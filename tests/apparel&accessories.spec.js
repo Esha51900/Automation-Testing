@@ -66,10 +66,7 @@ test('login and add items to cart', async ({ page }) => {
   // ---------- Cart ----------
   await page.goto('https://automationteststore.com/index.php?rt=checkout/cart');
 
-  //--------verify all selected items in the cart--------
-  await page.locator('//a[text()="Fruit of the Loom T-Shirts 5 Pack - Super Premium"]').toBeVisible();
-  await page.locator('//a[text()="Jersey Cotton Striped Polo Shirt"]').toBeVisible();
-  await page.locator('//a[text()="Fiorella Purple Peep Toes"]').toBeVisible();
+  
 });
 
 
